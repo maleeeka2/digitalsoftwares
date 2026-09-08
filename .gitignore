@@ -13,15 +13,12 @@ dist-ssr
 *.local
 
 # Environment variables
-.env
-.env.*
 !.env.example
 
 # Supabase CLI local cache
 supabase/.temp
 
 # Editor directories and files
-.vscode/*
 !.vscode/extensions.json
 .idea
 .DS_Store
@@ -32,4 +29,4 @@ supabase/.temp
 *.sw?
 
 .vercel
-.env*
+config.bat
